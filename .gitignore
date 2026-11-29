@@ -1,0 +1,12 @@
+# ADNI data must never be committed
+data/
+*.csv
+*.pkl
+
+results/
+.ipynb_checkpoints/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+.DS_Store
